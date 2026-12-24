@@ -55,6 +55,7 @@ export default function Navbar() {
     { href: '/', label: 'Turnamen', icon: Swords },
     { href: '/leaderboard', label: 'Leaderboard MMR', icon: Trophy },
     { href: '/bracket', label: 'Bagan', icon: Disc },
+  { href: '/profile', label: 'Profil', icon: User },
   ];
 
   return (
